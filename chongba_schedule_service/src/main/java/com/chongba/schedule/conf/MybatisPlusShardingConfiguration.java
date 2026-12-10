@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Configuration;
 import javax.sql.DataSource;
 
 /**
- * Created by 传智播客*黑马程序员.
+ * Created by 心飞*心飞为你飞.
  */
 @Configuration
 @AutoConfigureAfter(DataSource.class)

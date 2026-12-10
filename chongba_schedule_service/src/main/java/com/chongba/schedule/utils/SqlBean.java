@@ -5,7 +5,7 @@ import lombok.Data;
 import java.util.List;
 
 /**
- * Created by 传智播客*黑马程序员.
+ * Created by 心飞*心飞为你飞.
  */
 @Data
 public class SqlBean {

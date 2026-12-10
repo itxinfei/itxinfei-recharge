@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.concurrent.*;
 
 /**
- * Created by 传智播客*黑马程序员.
+ * Created by 心飞*心飞为你飞.
  */
 public class ThreadPoolExecutorTest {
 
@@ -21,14 +21,14 @@ public class ThreadPoolExecutorTest {
             threadPoolExecutor.execute(new MyRunnableTask(i));
         }*/
 
-       /* Future<String> future = threadPoolExecutor.submit(new MyCallableTask("黑马程序员"));
+       /* Future<String> future = threadPoolExecutor.submit(new MyCallableTask("心飞为你飞"));
         String result = future.get(5,TimeUnit.SECONDS);
         System.out.println(result);*/
        
        //批量的提交任务并且返回任务的执行结果
         List<MyCallableTask> callableTasks = new ArrayList<>();
         for(int i=0;i<100;i++){
-            callableTasks.add(new MyCallableTask("黑马程序员"+i));
+            callableTasks.add(new MyCallableTask("心飞为你飞"+i));
         }
         List<Future<String>> futureList = threadPoolExecutor.invokeAll(callableTasks);
         for (Future<String> stringFuture : futureList) {

@@ -6,7 +6,7 @@ import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.*;
 
 /**
- * Created by 传智播客*黑马程序员.
+ * Created by 心飞*心飞为你飞.
  */
 @FeignClient("schedule-service")
 public interface TaskServiceClient {

@@ -9,7 +9,7 @@ import java.util.Collection;
 import java.util.Date;
 
 /**
- * Created by 传智播客*黑马程序员.
+ * Created by 心飞*心飞为你飞.
  */
 @Slf4j
 public class ShardingAlgorithmMonth implements PreciseShardingAlgorithm<Date> {
