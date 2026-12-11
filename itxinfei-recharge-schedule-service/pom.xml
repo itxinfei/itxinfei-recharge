@@ -12,6 +12,11 @@
     <artifactId>itxinfei-recharge-schedule-service</artifactId>
 
     <dependencies>
+        <!-- Web 容器与 Spring MVC，TaskController 依赖 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
         <!-- mybatis-plus支持 -->
         <dependency>
             <groupId>com.baomidou</groupId>
@@ -79,6 +84,12 @@
             <version>2.3.29</version>
         </dependency>
         
+            <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.30</version>
+            <scope>provided</scope>
+        </dependency>
     </dependencies>
     
 </project>

@@ -19,6 +19,7 @@
     <description>心飞充值 聚合与依赖管理父 POM</description>
 
     <modules>
+        <module>itxinfei-recharge-common</module>
         <module>itxinfei-recharge-schedule-feign</module>
         <module>itxinfei-recharge-schedule-job</module>
         <module>itxinfei-recharge-schedule-service</module>
