@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
  * Created by 心飞*心飞为你飞.
  */
 @Data
-@ConfigurationProperties(prefix = "chongba")
+@ConfigurationProperties(prefix = "itxinfei-recharge")
 @Component
 public class SystemParams {
     

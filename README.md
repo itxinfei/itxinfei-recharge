@@ -48,7 +48,7 @@ docker compose up -d --build
 
 - 本仓库属于旧代号统一改造范围，包根已归一为 `com.itxinfei.recharge`。
 - 技术栈仍停留在 Spring Boot 2.1.3 + JDK 8，后续按统一基线分批升级。
-- 调度三个模块的父 POM 原名 `chongba_parent`，已更名为 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
+- 调度三个模块统一继承 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
 
 ## 联系
 

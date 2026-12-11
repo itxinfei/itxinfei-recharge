@@ -15,7 +15,7 @@ import java.util.Map;
 import java.util.concurrent.TimeUnit;
 
 @Data
-@ConfigurationProperties(prefix = "chongba")
+@ConfigurationProperties(prefix = "itxinfei-recharge")
 @Component
 public class SelectMaster {
 
