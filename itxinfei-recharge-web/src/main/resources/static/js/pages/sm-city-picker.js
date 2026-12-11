@@ -3847,7 +3847,7 @@ $.smConfig.rawCitiesData =
                         "name":"海港区"
                     },
                     {
-                        "name":"山海关区"
+                        "name":"心飞关区"
                     },
                     {
                         "name":"北戴河区"

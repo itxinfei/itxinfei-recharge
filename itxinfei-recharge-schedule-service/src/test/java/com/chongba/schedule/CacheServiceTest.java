@@ -29,18 +29,18 @@ public class CacheServiceTest {
     
     @Test
     public void test1(){
-        cacheService.set("itcast","itcast1");
-        String itcast = cacheService.get("itcast");
-        System.out.println("获取的数据:"+itcast);
-        cacheService.delete("itcast");
+        cacheService.set("itxinfei","itxinfei1");
+        String itxinfei = cacheService.get("itxinfei");
+        System.out.println("获取的数据:"+itxinfei);
+        cacheService.delete("itxinfei");
     }
     
     @Test
     public void test2(){
-        cacheService.set("itheia","itheima");
+        cacheService.set("itheia","itxinfei");
         cacheService.expire("itheia",5, TimeUnit.SECONDS);
 
-        cacheService.setEx("itheima1","itheima1",5,TimeUnit.SECONDS);
+        cacheService.setEx("itxinfei1","itxinfei1",5,TimeUnit.SECONDS);
     }
     
     @Test
