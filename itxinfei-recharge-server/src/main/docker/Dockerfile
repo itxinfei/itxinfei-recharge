@@ -9,10 +9,10 @@ RUN echo "http://mirrors.aliyun.com/alpine/v3.8/main" > /etc/apk/repositories \
     && ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime \
     && echo "Asia/Shanghai" > /etc/timezone
 
-ADD sailing-${VERSION}.jar sailing.jar
-RUN bash -c 'touch /sailing.jar'
+ADD itxinfei-recharge-server-${VERSION}.jar app.jar
+RUN bash -c 'touch /app.jar'
 
 EXPOSE 56085
 
 ENV JAVA_OPTS=""
-ENTRYPOINT ["bash", "-c", "java $JAVA_OPTS -jar /sailing.jar"]
+ENTRYPOINT ["bash", "-c", "java $JAVA_OPTS -jar /app.jar"]

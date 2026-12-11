@@ -1,7 +1,7 @@
 <#list  0..sqlbean.db_count-1 as dbCount>
-DROP database if exists `chongba_schedule${dbCount}`;
-CREATE DATABASE `chongba_schedule${dbCount}` DEFAULT CHARACTER SET utf8;
-USE `chongba_schedule${dbCount}`;
+DROP database if exists `itxinfei_recharge${dbCount}`;
+CREATE DATABASE `itxinfei_recharge${dbCount}` DEFAULT CHARACTER SET utf8;
+USE `itxinfei_recharge${dbCount}`;
 
 <#list 0..sqlbean.taskinfo_count-1 as taskCount>
 CREATE TABLE `taskinfo_${taskCount}` (

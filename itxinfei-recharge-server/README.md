@@ -46,7 +46,7 @@
 ##### 1.3.1 下载源码
 
 ```
-git clone https://github.com/fightingape/sailing.git
+git clone https://github.com/fightingape/itxinfei-recharge.git
 ```
 
 ##### 1.3.2 使用idea打开项目
@@ -67,7 +67,7 @@ https://cloud.tencent.com/product/isms/getting-started
 
 ##### 1.3.4 配置短信参数
 
-1. 打开项目中sailing/src/main/resources/application.yml
+1. 打开项目中itxinfei-recharge-server/src/main/resources/application.yml
 
 2. 将腾讯云短信服务获取到参数做如下配置：
 
@@ -84,7 +84,7 @@ https://cloud.tencent.com/product/isms/getting-started
 
 如果暂时没有申请到腾讯云短信服务，可以临时将验证码输出到控制台。
 
-修改sailing/src/main/java/com/itxinfei/sailing/handler/SmsNumberVerificationHandler.java
+修改itxinfei-recharge-server/src/main/java/com/itxinfei/recharge/handler/SmsNumberVerificationHandler.java
 
 ```java
 	@Override
@@ -103,8 +103,8 @@ https://cloud.tencent.com/product/isms/getting-started
 ##### 1.3.6 启动服务
 
 ```log
-Tomcat started on port(s): 56085 (http) with context path '/sailing'
-Started SailingBootstrap in 3.224 seconds (JVM running for 4.01)
+Tomcat started on port(s): 56085 (http) with context path '/itxinfei-recharge'
+Started ItxinfeiRechargeBootstrap in 3.224 seconds (JVM running for 4.01)
 Completed initialization in 7 ms
 ```
 

@@ -13,10 +13,10 @@ services:
     command: redis-server
     tty: true
 
-  sailing:
-    container_name: sailing
+  itxinfei-recharge-server:
+    container_name: itxinfei-recharge-server
     build: .
-    image: sailing:1.0-SNAPSHOT
+    image: itxinfei-recharge-server:1.0-SNAPSHOT
     network_mode: "host"
     ports:
       - "56085:56085"

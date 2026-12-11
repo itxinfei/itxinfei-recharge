@@ -10,5 +10,5 @@ server:
 #      discovery:
 #       register: false #不需要注册到consul
 #       
-#chongba:
+#itxinfei-recharge:
 #  selectMasterZookeeper: 192.168.200.129:2181       

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
-    <property name="LOG_CONTEXT_NAME" value="chongba"/>
+    <property name="LOG_CONTEXT_NAME" value="itxinfei-recharge"/>
     <!--定义日志文件的存储地址 勿在 LogBack 的配置中使用相对路径-->
     <property name="LOG_HOME" value="logs/${LOG_CONTEXT_NAME}" />
     <!-- 定义日志上下文的名称 -->
@@ -132,7 +132,7 @@
     </logger>
 
     <!-- 这个类的所有日志都可以输出到-->
-    <logger name="com.chongba.schedule.service.VisiableThreadPool" additivity="false">
+    <logger name="com.itxinfei.recharge.schedule.service.VisiableThreadPool" additivity="false">
         <appender-ref ref="file.thread"/>
     </logger>
 

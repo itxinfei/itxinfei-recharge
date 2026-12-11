@@ -1,11 +1,11 @@
 server:
   port: 56085
   servlet:
-    context-path: /sailing
+    context-path: /itxinfei-recharge
 
 spring:
   application:
-    name: sailing
+    name: itxinfei-recharge
 
   main:
     allow-bean-definition-overriding: true
