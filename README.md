@@ -1,5 +1,7 @@
 # 心飞充值（itxinfei-recharge）
 
+> 官网：<https://itxinfei-recharge.pages.dev/> ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-recharge> · <https://github.com/itxinfei/itxinfei-recharge>
+
 心飞系列中的话费充值项目，覆盖充值服务端、话费充值对接、定时调度与前台页面。代号 `recharge`，主分支 `master`。
 
 ## 技术栈

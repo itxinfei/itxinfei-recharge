@@ -1,5 +1,7 @@
 # Xinfei Recharge (itxinfei-recharge)
 
+> Website: <https://itxinfei-recharge.pages.dev/> | Repository: <https://github.com/itxinfei/itxinfei-recharge>
+
 [中文](README.md) · English
 
 A phone-bill recharge system from the Xinfei (心飞) series, covering the recharge server, carrier top-up integration, scheduled jobs and a web front end. The project codename is `recharge`; the default branch is `master`.
