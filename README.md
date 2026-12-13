@@ -25,6 +25,7 @@
 | `itxinfei-recharge-schedule-job` | 调度任务执行端 |
 | `itxinfei-recharge-schedule-feign` | 调度相关 Feign 客户端 |
 | `itxinfei-recharge-web` | 前台页面 |
+| `itxinfei-recharge-common` | 公共模块：缓存服务、常量、统一响应与异常类 |
 
 ## 快速开始
 
@@ -50,8 +51,13 @@ docker compose up -d --build
 - 技术栈仍停留在 Spring Boot 2.1.3 + JDK 8，后续按统一基线分批升级。
 - 调度三个模块统一继承 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
 
+## 许可
+
+本仓库基于 [Apache License 2.0](LICENSE) 开源。
+
 ## 联系
 
+- 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 - GitHub：[github.com/itxinfei](https://github.com/itxinfei)
 - Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei)
 - 微信公众号：心飞为你飞（`itxinfei88888888`）· 扫码关注
