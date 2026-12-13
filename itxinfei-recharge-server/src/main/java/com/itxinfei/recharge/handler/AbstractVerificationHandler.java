@@ -4,7 +4,7 @@ import com.itxinfei.recharge.dto.VerificationInfo;
 import com.itxinfei.recharge.generator.VerificationCodeGenerator;
 import com.itxinfei.recharge.generator.VerificationKeyGenerator;
 import com.itxinfei.recharge.store.VerificationStore;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 
 import java.util.Map;
 

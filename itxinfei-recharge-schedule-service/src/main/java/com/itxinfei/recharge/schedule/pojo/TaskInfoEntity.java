@@ -23,7 +23,7 @@ public class TaskInfoEntity implements Serializable{
 
     private static final long serialVersionUID = -3218564191925663119L;
     
-    @TableId(type = IdType.ID_WORKER)
+    @TableId(type = IdType.ASSIGN_ID)
     private Long taskId;
     
     @TableField

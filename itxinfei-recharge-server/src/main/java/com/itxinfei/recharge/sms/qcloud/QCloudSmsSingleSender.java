@@ -1,6 +1,6 @@
 package com.itxinfei.recharge.sms.qcloud;
 
-import com.alibaba.fastjson.JSONObject;
+import com.alibaba.fastjson2.JSONObject;
 import com.github.qcloudsms.SmsSenderUtil;
 import com.github.qcloudsms.SmsSingleSender;
 import com.github.qcloudsms.SmsSingleSenderResult;

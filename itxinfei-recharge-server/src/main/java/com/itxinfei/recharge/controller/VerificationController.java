@@ -4,10 +4,6 @@ package com.itxinfei.recharge.controller;
 import com.itxinfei.recharge.common.domain.RestResponse;
 import com.itxinfei.recharge.dto.VerificationInfo;
 import com.itxinfei.recharge.service.VerificationService;
-import io.swagger.annotations.Api;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -15,8 +11,10 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.Map;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 
-@Api(value = "验证码服务接口")
+@Tag(name = "验证码服务接口", description = "验证码服务接口")
 @RestController
 public class VerificationController {
 
@@ -25,12 +23,7 @@ public class VerificationController {
 
 
 
-    @ApiOperation(value="生成验证信息", notes="生成验证信息")
-    @ApiImplicitParams({
-            @ApiImplicitParam(name = "name", value = "业务名称", required = true, dataType = "String", paramType="query"),
-            @ApiImplicitParam(name = "payload", value = "业务携带参数，如手机号 ，邮箱", required = true, paramType="body"),
-            @ApiImplicitParam(name = "effectiveTime", value = "验证信息有效期(秒)", required = false, dataType = "String", paramType="query")
-    })
+    @Operation(summary = "生成验证信息", description = "生成验证信息")
     @PostMapping(value = "/generate")
     public RestResponse<VerificationInfo> generateVerificationInfo(@RequestParam("name")String name,
                                                                    @RequestBody Map<String,Object> payload,
@@ -40,12 +33,7 @@ public class VerificationController {
     }
 
 
-    @ApiOperation(value="校验", notes="校验")
-    @ApiImplicitParams({
-            @ApiImplicitParam(name = "name", value = "业务名称", required = true, dataType = "String", paramType="query"),
-            @ApiImplicitParam(name = "verificationKey", value = "验证key", required = true, dataType = "String", paramType="query"),
-            @ApiImplicitParam(name = "verificationCode", value = "验证码", required = true, dataType = "String", paramType="query")
-    })
+    @Operation(summary = "校验", description = "校验")
     @PostMapping(value = "/verify")
     public RestResponse<Boolean> verify(String name, String verificationKey, String verificationCode){
         Boolean isSuccess = verificationService.verify(name,verificationKey,verificationCode);
