@@ -36,7 +36,7 @@
 
 以下来自技术栈表与模块清单，是工程结构与版本统计，不是性能压测数据：
 
-- **5 个模块**：充值服务端、定时调度服务、调度任务、调度 Feign 客户端、前台页面
+- **6 个模块**（根 pom 聚合 5 个 Maven 模块 + 1 个前端页面工程）：充值服务端、定时调度服务、调度任务、调度 Feign 客户端、公共模块、前台页面
 - **Spring Boot 4.0.10 / Spring Cloud 2025.1.5 / JDK 25 / MyBatis-Plus 3.5.18.1**，构建用 Maven
 - 充值服务端端口 **56085**，上下文 `/itxinfei-recharge`
 
@@ -54,12 +54,15 @@
 ## 快速开始
 
 ```bash
-# 1. 服务端
-cd itxinfei-recharge-server
-mvn clean package -DskipTests
-java -jar target/itxinfei-recharge-server-1.0-SNAPSHOT.jar
+# 1. 在仓库根目录构建（根 pom 即聚合父 POM，全部模块一次编译）
+mvn -DskipTests compile
 
-# 2. 启动依赖：MySQL、Redis、Consul（地址见各模块 application-dev.yml）
+# 2. 只打服务端 jar（-am 自动带上 common 等依赖模块）
+mvn -pl itxinfei-recharge-server -am -DskipTests package
+java -jar itxinfei-recharge-server/target/itxinfei-recharge-server-1.0-SNAPSHOT.jar
+
+# 3. 启动依赖：MySQL、Redis、Consul（地址见各模块 application-dev.yml）
+#    编译验证：JDK 25 + Maven 3.9.16 下 mvn -DskipTests compile 全 6 个 reactor 模块 BUILD SUCCESS（2026-12-15）
 ```
 
 容器化：
