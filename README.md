@@ -69,6 +69,34 @@ cd itxinfei-recharge-server/src/main/docker
 docker compose up -d --build
 ```
 
+## 界面截图
+
+> 以下为仓库自带在线演示站（`docs/demo/`，静态演示数据，不对接真实后端）的真实运行截图，2026-12-15 用 Chrome 实拍，未做修饰。
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-01.png" alt="运营后台 · 工作台" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 工作台</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-02.png" alt="运营后台 · 充值订单" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 充值订单</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-merchant-01.png" alt="渠道对账台 · 对账概览" width="100%">
+</div>
+
+<p align="center"><sub>渠道对账台 · 对账概览</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-merchant-02.png" alt="渠道对账台 · 差异明细" width="100%">
+</div>
+
+<p align="center"><sub>渠道对账台 · 差异明细</sub></p>
+
 ## 边界与项目状态
 
 - 未做生产级压测与安全审计，属学习与二次开发用途，接真实支付渠道前请自行补齐。
