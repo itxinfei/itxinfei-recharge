@@ -5,7 +5,7 @@
   <a href="https://gitee.com/itxinfei/itxinfei-recharge/members"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/fork.svg?theme=gvp" alt="fork" /></a>
 </p>
 
-> 官网：<https://itxinfei-recharge.pages.dev/> ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-recharge> · <https://github.com/itxinfei/itxinfei-recharge>
+> 官网：<https://itxinfei-recharge.pages.dev/> ｜ 演示：<https://itxinfei-recharge.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-recharge> · <https://github.com/itxinfei/itxinfei-recharge>
 
 定位：一套话费充值的后端脚手架，把充值下单、渠道对接、定时调度和前台页面串成一条链路，可作为学习或二次开发的起点。代号 `recharge`，主分支 `master`。
 
