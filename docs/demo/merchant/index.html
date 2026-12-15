@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>心飞充值 · 渠道对账台 演示</title>
+<meta name="description" content="心飞充值 渠道对账台 演示环境，数据为本地虚构。">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../assets/demo.css">
+<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-recharge" data-demo-title="心飞充值 · 渠道对账台" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="login.html"></script>
+</head>
+<body>
+<div id="app"></div>
+<script id="demo-data" type="application/json">{"mode":"admin","brand":"#EA580C","module":"渠道对账","subtitle":"渠道对账台 · 演示","glyph":"CHN","name":"心飞充值","project":"itxinfei-recharge","views":[{"title":"对账概览","chart":{"title":"近 7 日对账量","bars":[{"v":24,"l":"周三"},{"v":26,"l":"周四"},{"v":28,"l":"周五"},{"v":19,"l":"周六"},{"v":16,"l":"周日"},{"v":27,"l":"周一"},{"v":28,"l":"今日"}],"note":"单位：百笔"},"kpis":[{"unit":"笔","tone":"ok","label":"昨日对账","delta":"金额 18.4 万","value":"2,846"},{"unit":"笔","tone":"warn","label":"平台差异","delta":"需人工核销","value":"3"},{"unit":"%","label":"成功率","value":"99.82"},{"unit":"万","label":"待结算","value":"17.2"}],"sub":"渠道视角 · T+1 对账","lines":{"title":"对账事件","items":[{"title":"移动渠道对账完成","time":"10:20","meta":"2,846 笔 · 差异 3 笔"},{"title":"差异单 3 笔待核销","time":"10:12","meta":"支付成功但渠道未回调"},{"title":"结算单已生成","time":"09:30","meta":"17.2 万元 · T+1 到账"},{"title":"渠道费率调整","time":"昨天","meta":"联通 0.35% → 0.33%"},{"title":"批量补单完成","time":"昨天","meta":"12 笔 · 由回调补发"}],"note":"按时间倒序"}},{"title":"差异明细","table":{"title":"差异单","cols":["渠道单号","手机号","金额","渠道状态","平台状态"],"rows":[["CM2024121400821","138****2210","100.00 元","成功",{"tone":"warn","t":"未回调"}],["CM2024121400818","139****1102","86.00 元","成功",{"tone":"warn","t":"未回调"}],["CM2024121400806","137****6688","100.00 元","成功",{"tone":"warn","t":"未回调"}],["CM2024121400791","135****3344","50.00 元","成功",{"tone":"ok","t":"已核销"}],["CM2024121400788","136****9900","30.00 元","退款",{"tone":"ok","t":"已核销"}],["CM2024121400775","188****1122","200.00 元","成功",{"tone":"ok","t":"已核销"}],["CM2024121400762","150****7788","100.00 元","争议",{"tone":"warn","t":"争议中"}],["CM2024121400750","131****4499","50.00 元","成功",{"tone":"ok","t":"已核销"}]],"note":"渠道 vs 平台"},"kpis":[{"unit":"笔","tone":"warn","label":"待核销","delta":"金额 286.00 元","value":"3"},{"unit":"笔","tone":"up","label":"已核销","delta":"今日","value":"12"},{"unit":"笔","label":"争议单","value":"1"}],"sub":"未核销优先"}],"updated":"数据截至 12-15 11:10","menu":["对账概览","差异明细"]}</script>
+<script>(function(){if(document.getElementById('demo-data')&&!document.getElementById('demo-app-js')){var s=document.createElement('script');s.id='demo-app-js';s.src="../assets/demo.js";document.body.appendChild(s);}})();</script>
+</body></html>
