@@ -1,8 +1,22 @@
 # 心飞充值（itxinfei-recharge）
 
+<p>
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/star.svg?theme=gvp" alt="star" /></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge/members"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/fork.svg?theme=gvp" alt="fork" /></a>
+</p>
+
 > 官网：<https://itxinfei-recharge.pages.dev/> ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-recharge> · <https://github.com/itxinfei/itxinfei-recharge>
 
-心飞系列中的话费充值项目，覆盖充值服务端、话费充值对接、定时调度与前台页面。代号 `recharge`，主分支 `master`。
+定位：一套话费充值的后端脚手架，把充值下单、渠道对接、定时调度和前台页面串成一条链路，可作为学习或二次开发的起点。代号 `recharge`，主分支 `master`。
+
+### 痛点与解法
+
+| 你关心的 | 这套怎么解 |
+|---|---|
+| 充值下单和渠道对接耦合在一起 | 服务端与充值对接分模块，Feign 调用解耦 |
+| 定时对账、补单靠人工 | 独立的调度服务 + 任务执行端，统一调度 |
+| 服务之间注册发现各自配置 | Spring Cloud Consul 统一服务发现 |
+| 前台页面与后端混在一个工程 | `itxinfei-recharge-web` 独立前台页面 |
 
 ## 技术栈
 
@@ -17,6 +31,14 @@
 | 构建 | Maven（各模块独立 pom） |
 
 以上版本取自仓库内 `pom.xml`，升级时以 `D:\MyCode\部署手册-中间件与数据.md` §2 为唯一真源。
+
+## 关键数字
+
+以下来自技术栈表与模块清单，是工程结构与版本统计，不是性能压测数据：
+
+- **5 个模块**：充值服务端、定时调度服务、调度任务、调度 Feign 客户端、前台页面
+- **Spring Boot 2.1.3 / JDK 8 / Spring Cloud Consul / MyBatis-Plus 3.1.2**，构建用 Maven
+- 充值服务端端口 **56085**，上下文 `/itxinfei-recharge`
 
 ## 模块
 
@@ -47,8 +69,9 @@ cd itxinfei-recharge-server/src/main/docker
 docker compose up -d --build
 ```
 
-## 项目状态
+## 边界与项目状态
 
+- 未做生产级压测与安全审计，属学习与二次开发用途，接真实支付渠道前请自行补齐。
 - 本仓库属于旧代号统一改造范围，包根已归一为 `com.itxinfei.recharge`。
 - 技术栈仍停留在 Spring Boot 2.1.3 + JDK 8，后续按统一基线分批升级。
 - 调度三个模块统一继承 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
