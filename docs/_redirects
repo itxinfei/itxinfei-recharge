@@ -1,0 +1,4 @@
+# 站点路径规则（Cloudflare Pages）
+/itxinfei-recharge/       /            200
+/itxinfei-recharge        /itxinfei-recharge/      301
+/itxinfei-recharge/*      /:splat       200
