@@ -22,11 +22,11 @@
 
 | 分类 | 选型 |
 | --- | --- |
-| 运行时 | JDK 8 |
-| 框架 | Spring Boot 2.1.3.RELEASE |
-| 服务发现 | Spring Cloud Consul（`spring-cloud-starter-consul-discovery`） |
+| 运行时 | JDK 25 |
+| 框架 | Spring Boot 4.0.10 |
+| 服务发现 | Spring Cloud 2025.1.5 + Consul（`spring-cloud-starter-consul-discovery`） |
 | 服务调用 | OpenFeign |
-| 持久层 | MyBatis-Plus 3.1.2 + MySQL |
+| 持久层 | MyBatis-Plus 3.5.18.1 + MySQL |
 | 缓存 | Redis |
 | 构建 | Maven（各模块独立 pom） |
 
@@ -37,7 +37,7 @@
 以下来自技术栈表与模块清单，是工程结构与版本统计，不是性能压测数据：
 
 - **5 个模块**：充值服务端、定时调度服务、调度任务、调度 Feign 客户端、前台页面
-- **Spring Boot 2.1.3 / JDK 8 / Spring Cloud Consul / MyBatis-Plus 3.1.2**，构建用 Maven
+- **Spring Boot 4.0.10 / Spring Cloud 2025.1.5 / JDK 25 / MyBatis-Plus 3.5.18.1**，构建用 Maven
 - 充值服务端端口 **56085**，上下文 `/itxinfei-recharge`
 
 ## 模块
@@ -101,7 +101,7 @@ docker compose up -d --build
 
 - 未做生产级压测与安全审计，属学习与二次开发用途，接真实支付渠道前请自行补齐。
 - 本仓库属于旧代号统一改造范围，包根已归一为 `com.itxinfei.recharge`。
-- 技术栈仍停留在 Spring Boot 2.1.3 + JDK 8，后续按统一基线分批升级。
+- 技术栈已升级到 **Spring Boot 4.0.10 + JDK 25 + Spring Cloud 2025.1.5**，与全仓基线一致；官网页与演示站按新版本描述。
 - 调度三个模块统一继承 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
 
 ## 许可
