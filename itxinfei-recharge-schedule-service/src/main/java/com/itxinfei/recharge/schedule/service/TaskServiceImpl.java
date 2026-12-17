@@ -78,7 +78,7 @@ public class TaskServiceImpl implements TaskService {
         try {
             Thread.sleep(1000L);
         } catch (InterruptedException e) {
-            e.printStackTrace();
+            log.error("syncData", e);
         }
 
         threadPoolTaskScheduler.scheduleAtFixedRate(new Runnable() {
@@ -100,7 +100,7 @@ public class TaskServiceImpl implements TaskService {
     }
     
     private void reloadData(){
-        System.out.println("init");
+        log.info("init");
         clearCache();
         //查询所有任务类型和优先级的分组
         QueryWrapper<TaskInfoEntity> wrapper = new QueryWrapper<>();
@@ -392,7 +392,7 @@ public class TaskServiceImpl implements TaskService {
     
     // @Scheduled(cron = "*/1 * * * * ?")
     public void refresh(){
-        System.out.println(System.currentTimeMillis()/1000+"执行了定时任务");
+        log.info("{}执行了定时任务", System.currentTimeMillis()/1000);
 
         threadPool.execute(new Runnable() {
             @Override
@@ -411,7 +411,7 @@ public class TaskServiceImpl implements TaskService {
                     cacheService.zRemove(futureKey,task);
                 }*/
                         cacheService.refreshWithPipeline(futureKey,topicKey,tasks);
-                        System.out.println("成功的将"+futureKey+"下的当前需要执行的任务数据刷新到"+topicKey+"下");
+                        log.info("成功的将{}下的当前需要执行的任务数据刷新到{}下", futureKey, topicKey);
                     }
                 }
             }

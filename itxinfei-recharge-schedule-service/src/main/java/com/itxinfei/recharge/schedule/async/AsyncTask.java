@@ -8,11 +8,10 @@ import org.springframework.stereotype.Component;
  */
 @Component
 public class AsyncTask {
-    
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(AsyncTask.class);
+
     @Async("mythreadpool")
     public void asyncTask(){
-        
-        System.out.println("spring boot async task test " +
-                Thread.currentThread().getName());
+        log.info("spring boot async task test {}", Thread.currentThread().getName());
     }
 }

@@ -12,13 +12,14 @@ import java.text.SimpleDateFormat;
 import java.util.*;
 
 public class GenerateSqlUtils {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(GenerateSqlUtils.class);
 
     public static void main(String[] args) throws ParseException {
         SqlBean sqlbean = new SqlBean();
         sqlbean.setDb_count(3);
         sqlbean.setTaskinfo_count(10);
         List<String> monthList= getMonthBetween("2019_1","2022_12");
-        System.out.println(monthList);
+        log.info("{}", monthList);
         sqlbean.setTaskinfo_logs_monthList(monthList);
         Map<String, Object> paramMp = new HashMap<String, Object>();
         paramMp.put("sqlbean", sqlbean);
@@ -75,15 +76,15 @@ public class GenerateSqlUtils {
             temp.process(root, out);
 
         } catch (IOException e) {
-            e.printStackTrace();
+            log.error("generate", e);
         } catch (TemplateException e) {
-            e.printStackTrace();
+            log.error("generate", e);
         } finally {
             try {
                 if (out != null)
                     out.close();
             } catch (IOException e) {
-                e.printStackTrace();
+                log.error("generate", e);
             }
         }
     }
