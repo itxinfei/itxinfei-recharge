@@ -1,13 +1,51 @@
-# 心飞充值（itxinfei-recharge）
+<p align="center"><img src="docs/brand/banner.png" alt="心飞充值 · ITXINFEI RECHARGE" width="100%"/></p>
 
-<p>
-  <a href="https://gitee.com/itxinfei/itxinfei-recharge/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/star.svg?theme=gvp" alt="star" /></a>
-  <a href="https://gitee.com/itxinfei/itxinfei-recharge/members"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/fork.svg?theme=gvp" alt="fork" /></a>
+<h1 align="center">心飞充值</h1>
+
+<p align="center">
+  <b>话费充值后端脚手架：运营后台 / 用户端 / 商户端三端，充值下单、渠道对接、定时调度、商户对账拆成独立模块</b><br/>
+  6 个工程模块（5 个 Maven 模块 + 1 个前台页面），Spring Boot 4.0.10 + Spring Cloud 2025.1.5，Consul 服务发现 + OpenFeign
 </p>
 
-> 官网：<https://itxinfei-recharge.pages.dev/> ｜ 演示：<https://itxinfei-recharge.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-recharge> · <https://github.com/itxinfei/itxinfei-recharge>
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-recharge/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/app/"><b>📱 用户端演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/merchant/"><b>💼 商户端演示</b></a>
+</p>
 
-定位：一套话费充值的后端脚手架，把充值下单、渠道对接、定时调度和前台页面串成一条链路，可作为学习或二次开发的起点。代号 `recharge`，主分支 `master`。
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-recharge.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/app/"><b>📱 用户端演示</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/merchant/"><b>💼 商户端演示</b></a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-recharge" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge/releases">版本发布</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-recharge/members"><img src="https://gitee.com/itxinfei/itxinfei-recharge/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/jdk.svg" alt="Java 25"/>
+  <img src="docs/badges/spring-boot.svg" alt="Spring Boot 4.0.10"/>
+  <img src="docs/badges/spring-cloud.svg" alt="Spring Cloud 2025.1.5"/>
+  <img src="docs/badges/license.svg" alt="License Apache-2.0"/>
+</p>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / 123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「快速开始」本地部署。GitHub Pages 为备用镜像。</sub></p>
+
+---
 
 ### 痛点与解法
 
@@ -105,7 +143,7 @@ docker compose up -d --build
 - 未做生产级压测与安全审计，属学习与二次开发用途，接真实支付渠道前请自行补齐。
 - 本仓库属于旧代号统一改造范围，包根已归一为 `com.itxinfei.recharge`。
 - 技术栈已升级到 **Spring Boot 4.0.10 + JDK 25 + Spring Cloud 2025.1.5**，与全仓基线一致；官网页与演示站按新版本描述。
-- 调度三个模块统一继承 `itxinfei-recharge-parent`，该父 POM 尚未入库，构建前需先补齐。
+- 调度三个模块统一继承根 POM `itxinfei-recharge-parent`（已在仓库，即根 `pom.xml`），在仓库根目录执行 `mvn -DskipTests compile` 即可聚合构建全部 5 个 Maven 模块。
 
 ## 许可
 
