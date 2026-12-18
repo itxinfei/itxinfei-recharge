@@ -158,3 +158,10 @@ docker compose up -d --build
 - 微信公众号：心飞为你飞（`itxinfei88888888`）· 扫码关注
 
 <img src="docs/心飞为你飞.jpg" alt="心飞为你飞 公众号二维码" width="160">
+
+## 商业交付方案
+
+本仓源码以 Apache-2.0 协议开源，可自由修改与商用，不收授权费。若需要在此基础上部署上线、按你的业务改造，或由我方承担交付，请先看方案：
+
+- [在线查看方案](docs/paid/商业交付方案-recharge.md)　|　[下载 Word 版](docs/paid/商业交付方案-recharge.docx)
+- 咨询与报价：itxinfei@gmail.com
