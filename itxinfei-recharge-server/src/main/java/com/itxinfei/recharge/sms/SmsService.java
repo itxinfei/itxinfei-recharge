@@ -5,7 +5,7 @@ package com.itxinfei.recharge.sms;
  * 短信服务
  * </p>
  *
- * @author zhupeiyuan
+ * @author itxinfei
  * @since 2019-07-12
  */
 public interface SmsService {

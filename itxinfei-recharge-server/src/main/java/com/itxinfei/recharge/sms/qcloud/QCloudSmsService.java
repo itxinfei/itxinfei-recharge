@@ -13,7 +13,7 @@ import org.springframework.stereotype.Service;
  * 腾讯云短信服务
  * </p>
  *
- * @author zhupeiyuan
+ * @author itxinfei
  * @since 2019-07-12
  */
 @Slf4j
