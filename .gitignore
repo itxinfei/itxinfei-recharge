@@ -2,3 +2,8 @@ target/
 
 !/docs/demo/
 !/docs/.nojekyll
+
+# --- 本机环境变量（.env.production / .env.development 仍需提交）---
+.env
+.env.local
+.env.*.local
