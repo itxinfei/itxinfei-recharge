@@ -1,18 +1,15 @@
-FROM openjdk:8-jre-alpine
-
-ENV VERSION 1.0-SNAPSHOT
-
-RUN echo "http://mirrors.aliyun.com/alpine/v3.8/main" > /etc/apk/repositories \
-    && echo "http://mirrors.aliyun.com/alpine/v3.8/community" >> /etc/apk/repositories \
-    && apk update upgrade \
-    && apk add --no-cache procps curl bash tzdata \
-    && ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime \
-    && echo "Asia/Shanghai" > /etc/timezone
-
+# 运行镜像与 pom 对齐：JDK 25（java.version=25 / maven.compiler.release=25）
+FROM eclipse-temurin:25-jre-jammy
+ENV VERSION 1.0-SNAPSHOT \
+    TZ=Asia/Shanghai
+RUN apt-get update -qq \
+    && apt-get install -y -qq --no-install-recommends procps curl tzdata \
+    && ln -snf /usr/share/zoneinfo/$TZ /etc/localtime \
+    && echo $TZ > /etc/timezone \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
 ADD itxinfei-recharge-server-${VERSION}.jar app.jar
-RUN bash -c 'touch /app.jar'
-
+RUN touch /app/app.jar
 EXPOSE 56085
-
 ENV JAVA_OPTS=""
-ENTRYPOINT ["bash", "-c", "java $JAVA_OPTS -jar /app.jar"]
+ENTRYPOINT ["sh", "-c", "exec java $JAVA_OPTS -jar /app/app.jar"]
