@@ -9,10 +9,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-recharge/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/admin/"><b>🖥 运营后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/app/"><b>📱 用户端演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-recharge/demo/merchant/"><b>💼 商户端演示</b></a>
+  <a href="https://itxinfei-recharge.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/app/"><b>📱 用户端演示</b></a> ·
+  <a href="https://itxinfei-recharge.pages.dev/demo/merchant/"><b>💼 商户端演示</b></a>
 </p>
 
 <p align="center">
